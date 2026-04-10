@@ -1,0 +1,56 @@
+ .block {
+  background-color: lightblue;
+  margin: 10px 0;
+  padding: 10px;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+img {
+  display: block;
+}
+
+p {
+  display: inline;
+}
+
+.container {
+  display: block;
+}
+
+.img-container {
+  display: block;
+}
+
+.p-container {
+  display: block;
+}
+
+
+
+
+
+   .block-to-inline{
+    display: inline;
+     background-color: lightblue;
+     margin: 0 5px;
+     padding: 5px;
+     width: 1000px;
+     height: 55px;
+   }
+.inline-to-block{
+  
+     display: block;
+     background-color: lightcoral;
+     margin: 10px 0;
+     padding: 10px;
+}
+
+.my-input {
+    display:block;
+    width: 100px
+    height: 55px;
+
+    padding: 10px;
+    margin: 10px ;   
+  }
